@@ -1,3 +1,28 @@
+[tool.poetry]
+name = "research-assistant-rag"
+version = "1.0.0"
+description = "Assistente de pesquisa pessoal baseado em RAG com Gemini e ChromaDB."
+authors = ["Israel Barbosa <israel.barbosa@meta.com.br>"]
+readme = "README.md"
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.10"
+google-genai = "^1.73.1"
+chromadb = "^1.5.8"
+sentence-transformers = "^5.4.1"
+pdfplumber = "^0.11.9"
+streamlit = "^1.57.0"
+python-dotenv = "^1.2.2"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^9.0.3"
+pytest-cov = "^7.1.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["."]
